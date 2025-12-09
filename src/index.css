@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.3s ease-out;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+  transition: background 0.2s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Smooth backdrop effect */
+.backdrop-blur-md {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+/* تحديد حجم الخط وشكل الخانات */
+.custom-calendar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 1rem;
+}
+
+/* تلوين اليوم المحدد */
+.custom-calendar .react-calendar__tile--active {
+  background-color: #214463ed !important;
+  color: #ffffff !important;
+  border-radius: 9999px !important;
+}
+
+/* تلوين اليوم الحالي */
+.custom-calendar .react-calendar__tile--now {
+  background-color: #f5faff !important;
+  font-weight: bold;
+  border-radius: 9999px;
+  color: #214463;
+}
+
+/* تلوين خلفية أيام الأسبوع */
+.custom-calendar .react-calendar__month-view__weekdays {
+  background-color: #fef9f3;
+  text-align: center;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays__weekday {
+  padding: 0.75rem 0;
+  color: #9ca3af;
+}
+
+/* فاصل بين كل أسبوع */
+.custom-calendar .react-calendar__month-view__days {
+  row-gap: 8px;
+  display: grid !important;
+  grid-template-columns: repeat(7, 1fr);
+}
+.vacation-name {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+
+/* CalendarStyles.css */
+.rbc-calendar {
+  direction: rtl;
+}
+.rbc-header {
+  background-color: #548ea4;
+  /* background-color: #bcbcbc; */
+  color: #fff;
+  padding: 8px !important ;
+  font-weight:600 !important;
+  /* border: 1px solid #214463; */
+}
+
+.rbc-toolbar {
+  margin-bottom: 1rem !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-direction: row-reverse !important;
+}
+
+.rbc-toolbar button {
+  background: #f8f9fa !important;
+  border: 1px solid #548ea4 !important;
+  padding: 8px 20px !important;
+  margin: 0 2px !important;
+  border-radius: 4px !important;
+  cursor: pointer  !important;
+}
+
+.rbc-toolbar button:hover {
+  background: #fff !important;
+}
+
+.rbc-toolbar button.rbc-active {
+  background: #548ea4 !important;
+  color: white !important;
+  border-color: #548ea4 !important;
+}
+
+/* Event styling */
+.rbc-event {
+  background-color: #548ea4 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 2px 4px !important;
+}
+
+.rbc-event-content {
+  font-size: 0.875rem !important;
+}
+
+/* Today's date */
+.rbc-today {
+  background-color: #f0f8ff !important;
+  color: #214463;
+}
+
+/* Selected date */
+.rbc-selected-cell {
+  background-color: #e3f2fd !important;
+}
+.rbc-label .rbc-time-header-gutter{
+visibility: hidden !important;
+}
+/* Time slots */
+.rbc-time-slot {
+  color: #666 !important;
+  font-size: 0.875rem;
+}
+
+/* Month view */
+.rbc-month-view {
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+}
+
+.rbc-date-cell {
+  text-align: center !important;
+  padding: 4px !important;
+}
+
+.rbc-date-cell.rbc-now {
+  font-weight: bold !important;
+  color: #548ea4 !important;
+}
