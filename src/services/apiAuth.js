@@ -11,7 +11,7 @@ export const useLogin = () => {
     mutationFn: (credentials) => {
       const formattedCredentials = {
         params: {
-          db: "kowader17",
+          db: "thimar17",
           login: credentials.login,
           password: credentials.password,
         },

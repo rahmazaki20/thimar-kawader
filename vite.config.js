@@ -6,13 +6,13 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://kawader17.areez.co",
+        target: "https://thimar.areez.co/",
         changeOrigin: true,
         secure: false,
         rewrite:  (path) => path.replace(/^\/api/, '')
       },
       "/web" : {
-        target : "https://kawader17.areez.co",
+        target : "https://thimar.areez.co/",
         changeOrigin: true,
         secure : false
       }

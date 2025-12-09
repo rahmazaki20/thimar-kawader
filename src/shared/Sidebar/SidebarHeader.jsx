@@ -1,7 +1,6 @@
 import { useState } from "react";
 import logo from "../../assets/MainLogo.png";
-export default function SidebarHeader() {
-    const [collapsed, setCollapsed] = useState(false);
+export default function SidebarHeader({ collapsed, onToggle }) {
     return (
         <>
             <div className="relative p-6  border-b-2 border-gradient-to-r from-blue-100 to-indigo-100">
@@ -34,7 +33,7 @@ export default function SidebarHeader() {
 
                         <div className="relative group  z-[9999]">
                             <button
-                                onClick={() => setCollapsed(!collapsed)}
+                                onClick={onToggle}
                                 className="relative p-3 rounded-2xl bg-white/80 backdrop-blur-sm border border-gray-200/50 hover:border-blue-300/50 shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105"
                             >
                                 <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-indigo-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
